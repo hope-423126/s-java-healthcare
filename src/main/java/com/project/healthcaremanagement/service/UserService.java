@@ -13,6 +13,5 @@ public class UserService
     public void addPost(UserModel users)
     {
         userRepository.save(users);
-
     }
 }
